@@ -1,0 +1,17 @@
+{
+  "name": "harness-native-plugin-prototype",
+  "displayName": "Harness Plugin Prototype",
+  "version": "0.2.0",
+  "defaultEnabled": false,
+  "description": "Dependency-closed skills using a verified, plugin-managed Bun runtime",
+  "author": {
+    "name": "Prototype"
+  },
+  "repository": "https://github.com/myagentdojo/agent-plugin-template",
+  "license": "MIT",
+  "keywords": [
+    "agent-plugin",
+    "bun"
+  ],
+  "skills": "./skills/"
+}

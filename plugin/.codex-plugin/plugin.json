@@ -1,0 +1,31 @@
+{
+  "name": "harness-native-plugin-prototype",
+  "version": "0.1.1",
+  "description": "Dependency-closed skills using a verified, plugin-managed Bun runtime",
+  "author": {
+    "name": "Prototype"
+  },
+  "repository": "https://github.com/myagentdojo/agent-plugin-template",
+  "license": "MIT",
+  "keywords": [
+    "agent-plugin",
+    "bun"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Harness Plugin Prototype",
+    "shortDescription": "Run a portable plugin skill",
+    "longDescription": "Dependency-closed skills for Claude Code and Codex using one verified, plugin-managed Bun runtime.",
+    "developerName": "Prototype",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Execute verified Bun code",
+      "Download Bun after approval",
+      "Write private runtime cache",
+      "Use network during repair"
+    ],
+    "defaultPrompt": [
+      "Run the hello-world distribution proof."
+    ]
+  }
+}
